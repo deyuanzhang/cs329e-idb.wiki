@@ -5,7 +5,7 @@ Regardless of your level of proficiency with Pokémon, [insert name of website h
 
 **Use cases**  
 Among the use cases of our website, some include:  
-* Brushing up on Pokémon knowledge  
-* Creating your Pokémon team  
-* Researching new Pokémon types and moves  
-* Finding pictures of Pokémon to look at
+*  Brushing up on Pokémon knowledge  
+*  Creating your Pokémon team  
+*  Researching new Pokémon types and moves  
+*  Finding pictures of Pokémon to look at
