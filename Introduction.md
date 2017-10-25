@@ -4,8 +4,8 @@ That’s why we have created [insert name of website here]. With our website, yo
 Regardless of your level of proficiency with Pokémon, [insert name of website here] is a great way to keep up to date on the most recent updates on Pokémon, moves, and types.
 
 **Use cases**  
-Among the use cases of our website, some include:
-•	Brushing up on Pokémon knowledge
-•	Creating your Pokémon team
-•	Researching new Pokémon types and moves
+Among the use cases of our website, some include:  
+•	Brushing up on Pokémon knowledge  
+•	Creating your Pokémon team  
+•	Researching new Pokémon types and moves  
 •	Finding pictures of Pokémon to look at
