@@ -1,0 +1,1 @@
+The Bio page contains information pertaining to the team members of the group, as well as the statistics of the group.
