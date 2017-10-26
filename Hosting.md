@@ -1,1 +1,1 @@
-Our website is served by **Google Cloud Platforms** (GCP), using **Flask** to embed the static content into the HTML. The hosting on GCP is enabled using a URL provided by **NameCheap**.
+For our Pokemon website, we ended up deciding to use Google Cloud Platforms, instead of Digital Ocean, in order to make the fullest use of the GCP coupon provided to us. Our Pokemon website is served by **Google Cloud Platforms** (GCP), using **Flask** and Python to embed the static content into the HTML. The hosting on GCP is enabled using a URL provided by **NameCheap**.
