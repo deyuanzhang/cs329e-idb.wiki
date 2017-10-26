@@ -1,0 +1,1 @@
+From the home (splash) page, users can use the navigation bar to go to one of the three **index pages**: Pokemon, Pokemon moves, and Pokemon types. These index pages contain a simple list of all the items in the specific category. Each item will have a link that will redirect the user to a more detailed page on the specific item that was clicked.
