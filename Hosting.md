@@ -1,1 +1,1 @@
-GCP
+Our website is served by **Google Cloud Platforms** (GCP), using **Flask** to embed the static content into the HTML. The hosting on GCP is enabled using a URL provided by **NameCheap**.
