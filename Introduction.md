@@ -9,5 +9,6 @@ Among the use cases of our website, some include:
 *  Creating your Pokémon team  
 *  Researching new Pokémon types and moves  
 *  Finding pictures of Pokémon to look at  
+
 The overall goal of the website is to create a central location for Pokemon lovers everywhere to find the most up-to-date information on Pokemon moves, Pokemon type, and Pokemon.
 
