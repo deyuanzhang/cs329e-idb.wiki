@@ -1,1 +1,1 @@
-List of Pokemon moves
+This page is a list of Pokemon moves where Pokemon trainers can learn more about the different Pokemon moves. By clicking on a particular move, there will be more detail about the move, including a description, the type of the move, as well as links to Pokemon that are able to use the move. 
