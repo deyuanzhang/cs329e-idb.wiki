@@ -1,0 +1,1 @@
+This phase entails the cleanup of the website for aesthetic purposes and implementation of search functionality to filter the models. In addition, we will utilize PlanIt Poker to create, discuss, and implement at least ten user stories. The last steps involve completion of a group presentation and finishing the critiques of our own website and that of another group's. 
