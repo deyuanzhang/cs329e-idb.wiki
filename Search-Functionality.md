@@ -1,1 +1,1 @@
-In the website, there is search and filter functionality.
+In the website, there is search and filter functionality. This was enabled by querying from the database to find the correct elements that the user is looking for.
