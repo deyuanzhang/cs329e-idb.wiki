@@ -33,7 +33,7 @@ Utilizing PlanIt Poker at http://www.planitpoker.com, we were able to set up at 
 **Estimation time for completion:** 1 hours   
 **Actual time for completion:** 2 hours
 ## User Story 9
-"I would love to have something on the website that shows how many total Pokemon, moves, and types there are total."   
+"I would love to have something on the website that shows how many total Pokemon, moves, and types there are total. This way I can see how large the database is, as well as how much the Pokemon world has grown since I last played the game."   
 **Estimation time for completion:** 30 minutes   
 **Actual time for completion:** 30 minutes
 ## User Story 10
