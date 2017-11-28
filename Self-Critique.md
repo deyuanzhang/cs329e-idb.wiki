@@ -1,3 +1,4 @@
+This is our own self critique:
 ## What did we do well?    
 One thing we did well, was we were able to create a very clean website that is very easy to use and navigate through. The information on the website is very easy to understand and the website itself is very easy to navigate through. Thus, this makes it a lot easier for the end-user.
 ## What did we learn?
