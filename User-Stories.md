@@ -25,6 +25,18 @@ Utilizing PlanIt Poker at http://www.planitpoker.com, we were able to set up at 
 **Estimation time for completion:** 1 hours   
 **Actual time for completion:** 1 hours
 ## User Story 7
+"Something that I would really like to see in the website is a way to filter so I can see which Pokemon has the most attack or defense. Having this feature would allow me to choose the best Pokemon to add to my team!"   
+**Estimation time for completion:** 2 hours   
+**Actual time for completion:** 4 hours
 ## User Story 8
+"As a coder, I would love to see who made this website and what tools they used. There is a lot I can learn from how this website was created - everything from the front-end to the back-end database."   
+**Estimation time for completion:** 1 hours   
+**Actual time for completion:** 2 hours
 ## User Story 9
+"I would love to have something on the website that shows how many total Pokemon, moves, and types there are total."   
+**Estimation time for completion:** 30 minutes   
+**Actual time for completion:** 30 minutes
 ## User Story 10
+"It would be cool to have a feature where I can select the number of entries are displayed on each page. That way I can change it and scroll down, rather than having to go from page to page."   
+**Estimation time for completion:** 1.5 hours   
+**Actual time for completion:** 1 hour
